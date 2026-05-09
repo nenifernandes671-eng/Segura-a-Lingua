@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Segura a Língua</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- TELA INICIAL -->
+
+    <section id="startScreen" class="screen active">
+
+        <div class="start-box">
+
+            <h1>SEGURA A LÍNGUA</h1>
+
+            <p>
+                Gere palavras aleatórias e divirta-se
+            </p>
+
+            <button id="startBtn">
+                COMEÇAR
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- TELA DO JOGO -->
+
+    <section id="gameScreen" class="screen">
+
+        <div class="game-container">
+
+            <!-- topo -->
+
+            <div class="top-bar">
+
+                <div class="info-box">
+                    ⏱ <span id="timer">60</span>
+                </div>
+
+                <div class="info-box">
+    🏆 <span id="score">0</span>
+</div>
+
+                <div class="info-box">
+                    🎯 <span id="counter">0 / 0</span>
+                </div>
+
+            </div>
+
+            <!-- card -->
+
+            <div class="card">
+
+                <div class="effects e1">⭐</div>
+                <div class="effects e2">⚡</div>
+                <div class="effects e3">⭐</div>
+
+                <!-- categoria -->
+
+                <div class="category-area">
+
+                    <label>
+                        Dificuldade:
+                    </label>
+
+                    <select id="categorySelect">
+
+                        <option value="todos">
+                            Todas
+                        </option>
+
+                        <option value="Facil">
+                            Facil
+                        </option>
+
+                        <option value="Medio">
+                            Medio
+                        </option>
+
+                        <option value="Dificil">
+                            Dificil  
+                        </option>
+
+                        <option value="Hardcore">
+                            Hardcore
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- palavra -->
+
+                <div class="word-box" id="wordBox">
+
+                    <span id="word">
+                        Clique em gerar
+                    </span>
+
+                </div>
+
+                <!-- botões -->
+
+                <div class="buttons">
+
+                    <button id="generateBtn">
+                        GERAR PALAVRA
+                    </button>
+
+                    <button id="restartBtn">
+                        REINICIAR
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TELA FINAL -->
+
+    <section id="endScreen" class="screen">
+
+        <div class="end-box">
+
+            <h2>
+                Tempo encerrado
+            </h2>
+
+            <p>
+    Sua pontuação:
+</p>
+
+<h1 id="finalScore">
+    0
+</h1>
+
+<p>
+    Recorde:
+    <span id="bestScore">0</span>
+</p>
+
+            <button id="playAgainBtn">
+                JOGAR NOVAMENTE
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
